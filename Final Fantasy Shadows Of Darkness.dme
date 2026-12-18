@@ -1,0 +1,30 @@
+// DM Environment file for Final Fantasy 7.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include <deadron\basecamp\BaseCamp.dme>
+#include "battle system.dm"
+#include "Battle System2.dm"
+#include "Donate.dm"
+#include "Final Fantasy 7.dm"
+#include "login2.dm"
+#include "magic.dm"
+#include "mobs.dm"
+#include "music.dm"
+#include "obj.dm"
+#include "s_missle.dm"
+#include "Verbs.dm"
+#include "wep.dm"
+#include "RandomCombat.dmp"
+// END_INCLUDE
+
