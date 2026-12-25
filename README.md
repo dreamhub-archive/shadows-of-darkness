@@ -18,7 +18,7 @@ The battle system is turn-based and slotted: numbered battles with attackers and
 | **Contents** | 12 source files · 1 map · 22 icon sheets · 8 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/shadows-of-darkness
+https://atomixentertainment.org/shadows-of-darkness
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
